@@ -22,7 +22,9 @@ public class RegistrazioneAudio extends ElementoMultimediale implements Player, 
 
     @Override
     public void alzaVolume() {
-        volume++;
+        if (volume < 10) {
+            volume++;
+        }
     }
 
 

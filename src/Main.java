@@ -15,7 +15,8 @@ public class Main {
         Immagine immagine2 = new Immagine("Quadro Picasso", 7);
 
         ElementoMultimediale[] array = {RegistrazioneAudio1, video1, video2, immagine, immagine2};
-        int num = 7;
+
+        int num = 1;
         do {
             System.out.println("Scegli un numero da 1 a 5 per riprodurre qualcosa (0 per annullare)");
             num = Integer.parseInt(scanner.nextLine());
